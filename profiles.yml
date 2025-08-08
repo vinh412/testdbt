@@ -1,0 +1,30 @@
+# smartvoice_analytics:
+#   target: dev
+#   outputs:
+#     dev:
+#       type: starrocks
+#       host: 10.165.22.31
+#       port: 32040
+#       schema: smartvoice_analyst
+#       username: root
+#       password: Vnpt2025Dat@DrivenKPI
+#       threads: 1
+#       keepalives_idle: 0
+
+duongtest:
+  outputs:
+
+    dev:
+      type: trino
+      method: ldap
+      user: fa9b8e3a-bd1e-4bd2-9059-2e319ab3ed3f
+      password: p9847nqe06sjfrxflf02
+      database: test
+      host: d1448160-660c-4278-9fe8-13e4e9cdf290.vnptoss.com
+      port: 443
+      schema: test
+      http_scheme: https
+
+
+  target: dev
+
